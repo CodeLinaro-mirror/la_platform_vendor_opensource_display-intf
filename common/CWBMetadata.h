@@ -23,6 +23,7 @@ typedef struct
 typedef struct vendor_qti_hardware_display_common_algo_metadata {
   struct vendor_qti_hardware_display_common_smart_selection_algo_metadata
       smart_selection_algo_metadata;
+  uint64_t sdc_trigger_tag;
 } vendor_qti_hardware_display_common_algo_metadata;
 
 typedef struct vendor_qti_hardware_display_common_cwb_metadata {
